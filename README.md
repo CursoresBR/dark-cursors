@@ -13,7 +13,7 @@ Pacotes de cursores gamer para Windows, com formato arredondado suave, tamanho c
 ## Pré-visualização dos Temas
 
 ### Cyber Gradient Soft Rounded (Dark)
-![Cyber Gradient](preview-cyber.jpeg)
+![Cyber Gradient](preview-cyber.png)
 
 ### Toxic Emerald Soft Rounded (Dark)
 ![Toxic Emerald](preview-toxic.png)
