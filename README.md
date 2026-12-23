@@ -20,7 +20,8 @@ Pacotes de cursores gamer para Windows, com formato arredondado suave, tamanho c
 
 ### Stealth Black White Soft Rounded (Dark)
 ![Stealth Black White](BlackWhite.png)
-
+### Gold-Luxury
+![GoldLuxury_SoftRounded_Cursors](Gold-Luxury.png)
 ---
 
 ## Como transferir e instalar
